@@ -1,0 +1,95 @@
+{
+  "products": [
+    {
+      "id": "p1",
+      "title": "Gold Plated Earrings",
+      "price": 299,
+      "images": [
+        "/images/product1.png"
+      ],
+      "description": "Stylish gold-plated earrings — imitation jewellery."
+    },
+    {
+      "id": "p2",
+      "title": "Traditional Choker",
+      "price": 499,
+      "images": [
+        "/images/product2.png"
+      ],
+      "description": "Beautiful choker for festivities."
+    },
+    {
+      "id": "p3",
+      "title": "Black Bead Necklace",
+      "price": 399,
+      "images": [
+        "/images/product3.png"
+      ],
+      "description": "Classic black-bead mangalsutra style."
+    },
+    {
+      "id": "p4",
+      "title": "Colorful Danglers",
+      "price": 349,
+      "images": [
+        "/images/product4.png"
+      ],
+      "description": "Colorful danglers with tiny stones."
+    },
+    {
+      "id": "p5",
+      "title": "Stylish Necklace",
+      "price": 279,
+      "images": [
+        "/images/product5.png"
+      ],
+      "description": "Daily-wear stylish necklace."
+    },
+    {
+      "id": "p6",
+      "title": "Elegant Pendant",
+      "price": 319,
+      "images": [
+        "/images/product6.png"
+      ],
+      "description": "Elegant pendant with red stone."
+    },
+    {
+      "id": "p7",
+      "title": "Multi-stone Necklace",
+      "price": 359,
+      "images": [
+        "/images/product7.png"
+      ],
+      "description": "Multi-stone decorative necklace."
+    },
+    {
+      "id": "p8",
+      "title": "Square-stone Necklace",
+      "price": 389,
+      "images": [
+        "/images/product8.png"
+      ],
+      "description": "Square-stone centerpiece necklace."
+    }
+  ],
+  "orders": [
+    {
+      "items": [
+        {
+          "id": "p2",
+          "title": "Traditional Choker",
+          "price": 499,
+          "images": [
+            "/images/product2.png"
+          ],
+          "description": "Beautiful choker for festivities.",
+          "qty": 1
+        }
+      ],
+      "total": 499,
+      "id": "o1765539430492",
+      "createdAt": "2025-12-12T11:37:10.493Z"
+    }
+  ]
+}
